@@ -61,5 +61,6 @@ In many colleges, course details, enrollments, and student progress are maintain
 
 ## 👤 Author
 
-**Ganesh**
-BCA, Kamaraj College, Thoothukudi
+**Shree Pranava Ganesh N R**
+BCA 
+Kamaraj College, Thoothukudi
